@@ -1,9 +1,9 @@
 pandas
 numpy
-scikit-learn
 mlflow
 fastapi
 uvicorn
 joblib
 pytest
 openpyxl
+scikit-learn==1.6.1
